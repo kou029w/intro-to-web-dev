@@ -27,6 +27,56 @@ title: Day 1 コア技術編・AI プラットフォームとしての Web
 
 ---
 
+<!-- _class: seq -->
+<!-- _backgroundImage: url('https://kou029w.github.io/me.webp') -->
+<!-- _backgroundSize: 240px -->
+<!-- _backgroundPosition: right 70px center -->
+<!-- _backgroundRepeat: no-repeat -->
+
+# 講師
+
+渡邉浩平
+[kou029w.github.io](https://kou029w.github.io/)
+
+WebDINO Japan エンジニア
+
+- Web 技術の研究開発
+- 開発者向けの研修
+
+---
+
+<!-- _class: cols seq -->
+<!-- _footer: "[一般社団法人 WebDINO Japan - www.webdino.org](https://www.webdino.org/)" -->
+
+<style scoped>
+section.cols { grid-template-columns: repeat(3, 1fr); column-gap: 40px; }
+section.cols > p:nth-of-type(n+2) { grid-row: 3; font-size: 24px; }
+section.cols > p:nth-of-type(2) { grid-column: 1; }
+section.cols > p:nth-of-type(3) { grid-column: 2; }
+section.cols > p:nth-of-type(4) { grid-column: 3; }
+</style>
+
+# ![h:72 WebDINO Japan](assets/webdino-logo-horizontal.svg)
+
+Web とオープンを軸にする非営利組織。前身は Mozilla Japan
+
+[![Web×IoT メイカーズチャレンジ PLUS](assets/webdino-webiotmakers.webp)](https://webiotmakers.github.io/)
+OSSとWeb標準でIoTを学ぶ
+イベント
+[webiotmakers.github.io](https://webiotmakers.github.io/)
+
+[![デジタル空間にもっと信頼を。Originator Profile](assets/webdino-op.webp)](https://originator-profile.org/)
+Webの発信者を確かめられる
+ようにする研究
+[originator-profile.org](https://originator-profile.org/)
+
+[![旅行プランを提案する Puda のチャット画面](assets/webdino-puda.webp)](https://github.com/webdino/puda-palafito)
+AIに渡す個人データの粒度を
+選べるようにする研究
+[webdino/puda-palafito](https://github.com/webdino/puda-palafito)
+
+---
+
 <!-- _class: day late-note -->
 
 # 今日の時間割
