@@ -25,6 +25,7 @@
     - [Speech Recognition API](web-ai/hardware/speech-recognition.md)
     - [声でサーボモーターを動かす](web-ai/hardware/voice-servo.md)
     - [センサーと音声をPrompt APIでつなぐ](web-ai/hardware/sensor-assistant.md)
+    - [温湿度からエアコンをつけて読み上げる](web-ai/hardware/aircon-assistant.md)
     - [グループワーク](web-ai/hardware/group-work.md)
   - [困ったときは](web-ai/troubleshooting.md)
 - [Web開発研修](training.md)

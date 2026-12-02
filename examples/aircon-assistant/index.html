@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>温湿度からエアコンをつけて読み上げる</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fogtype/css" />
+  <style>
+    html {
+      font-size: 100%;
+    }
+    body { font-family: sans-serif; max-width: 52rem; margin: 2rem auto; padding: 0 1rem; }
+    button, input, select { font: inherit; padding: .4rem; margin: .2rem; }
+    pre { white-space: pre-wrap; overflow-wrap: anywhere; background: #eee; color: #111; padding: 1rem; }
+    #preference { width: min(90%, 28rem); }
+    #aircon { display: inline-block; padding: .6rem 1.2rem; border-radius: .5rem; font-weight: bold; background: #ddd; color: #333; }
+    #aircon[data-power="on"] { background: #0969da; color: #fff; }
+  </style>
+  <main>
+    <h1>温湿度からエアコンをつけて読み上げる</h1>
+    <p id="status" role="status">「モデルを準備」を押してください。</p>
+    <button id="prepare" type="button">モデルを準備</button>
+    <button id="connect" type="button">Core2に接続</button>
+    <h2>室内の状態</h2>
+    <pre id="state">未接続</pre>
+    <h2>エアコン</h2>
+    <p>エアコンの状態: <span id="aircon" data-power="off">OFF</span></p>
+    <label>現在の状態を合わせる
+      <select id="power">
+        <option value="off">OFF</option>
+        <option value="on">ON</option>
+      </select>
+    </label>
+    <p>サーボモーター（チャンネル0）で、エアコンのスイッチを押して戻します。可動範囲に合わせて角度を設定してください。</p>
+    <label>戻す角度 <input id="home" type="number" min="0" max="180" value="90" /></label>
+    <label>押す角度 <input id="press" type="number" min="0" max="180" value="120" /></label>
+    <h2>判断</h2>
+    <label for="preference">利用者の希望（任意）</label><br />
+    <input id="preference" value="暑がりなので、蒸し暑いときは早めに冷房をつけたい" />
+    <p><label><input id="speak" type="checkbox" checked />判断を読み上げる</label></p>
+    <p><label><input id="auto" type="checkbox" />可動範囲を確認しました。15秒ごとに自動で判断します。</label></p>
+    <button id="judge" type="button">今すぐ判断</button>
+    <pre id="result" aria-live="polite"></pre>
+    <h2>記録</h2>
+    <pre id="log"></pre>
+  </main>
+  <script type="module" src="script.js"></script>
+</html>

@@ -47,6 +47,7 @@ Core2には、USBシリアルとセンサーやサーボモーターのあいだ
 7. [Speech Recognition API](speech-recognition.md)
 8. [声でサーボモーターを動かす](voice-servo.md)
 9. [センサーと音声をPrompt APIでつなぐ](sensor-assistant.md)
+10. [温湿度からエアコンをつけて読み上げる](aircon-assistant.md)
 
 最後の演習では、揺れへの警告、計測条件の変更、状態への質問をつなぎます。
 判断と機器の応答は、[File System Access APIとOPFS](../file-system.md)で保存します。
