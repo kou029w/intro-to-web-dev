@@ -567,7 +567,7 @@ PART 6
 
 # 連携例を起動する
 
-* LiveCodes：https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/sensor-assistant
+* LiveCodes：https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/sensor-assistant/livecodes.json
 * 新しいタブ：https://kou029w.github.io/intro-to-web-dev/examples/sensor-assistant/
 
 * 「モデルを準備」を押してから「Core2 に接続」

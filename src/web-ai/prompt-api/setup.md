@@ -62,10 +62,10 @@ VRAMやメモリの容量は、次の方法で確認できます。
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-check)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-check/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-check)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-check/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-check?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-check" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-check/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 最小限の確認で済ませたい場合は、DevToolsのコンソールで次のコードを実行します。
 `"available"`が返れば準備完了です。

@@ -23,10 +23,10 @@ Day1のこの時間（45分）では、まずプレイグラウンドを動か�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-playground)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-playground/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-playground)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-playground/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-playground?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-playground" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-playground/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 ## 類義語検索
 
@@ -35,10 +35,10 @@ Day1のこの時間（45分）では、まずプレイグラウンドを動か�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-synonym-finder)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-synonym-finder/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-synonym-finder)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-synonym-finder/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-synonym-finder?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-synonym-finder" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-synonym-finder/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 ## 気象データの説明（Open-Meteo）
 
@@ -48,10 +48,10 @@ APIキー不要のOpen-Meteoから、入力した地名（Tokyo / Osaka / Kyoto�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-open-meteo)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-weather-open-meteo/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-open-meteo)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-weather-open-meteo/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-open-meteo?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-open-meteo" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-weather-open-meteo/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 ## 気象データの説明（wttr.in）
 
@@ -60,10 +60,10 @@ wttr.inの`format=j1`から取得した英語の天気表現を、日本語に�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-wttr)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-weather-wttr/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-wttr)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-weather-wttr/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-wttr?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-weather-wttr" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-weather-wttr/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 ## 画像を説明してもらう
 
@@ -72,10 +72,10 @@ wttr.inの`format=j1`から取得した英語の天気表現を、日本語に�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-image)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-image/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-image)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-image/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-image?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-image" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-image/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 ## 音声を文字起こしする
 
@@ -84,10 +84,10 @@ wttr.inの`format=j1`から取得した英語の天気表現を、日本語に�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-audio)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-audio/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-audio)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-audio/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-audio?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="microphone; language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-audio" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="microphone; language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-audio/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 <!--
 ## コンテキスト使用量の管理
@@ -96,10 +96,10 @@ wttr.inの`format=j1`から取得した英語の天気表現を、日本語に�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-context-window)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-context-window/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-context-window)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-context-window/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-context-window?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-context-window" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-context-window/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 -->
 <!--
 ## ツール呼び出し（天気ツール）
@@ -108,10 +108,10 @@ wttr.inの`format=j1`から取得した英語の天気表現を、日本語に�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-tool-use)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-tool-use/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-tool-use)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-tool-use/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-tool-use?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-tool-use" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-tool-use/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 -->
 
 ## 書き起こしのフィラー除去
@@ -121,7 +121,7 @@ wttr.inの`format=j1`から取得した英語の天気表現を、日本語に�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-filler-cleanup)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-filler-cleanup/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-filler-cleanup)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-filler-cleanup/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-filler-cleanup?file=script.js&view=preview)
 
-<iframe loading="lazy" allow="microphone; language-model" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/prompt-api-filler-cleanup" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" allow="microphone; language-model" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/prompt-api-filler-cleanup/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>

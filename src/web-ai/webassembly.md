@@ -91,10 +91,10 @@ WebGPUを使えるブラウザで、次のサンプルを開いてください�
 
 [![View on GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white)](https://github.com/kou029w/intro-to-web-dev/tree/main/examples/webllm-summary)
 [![Demo](https://img.shields.io/badge/Demo-0969da)](https://kou029w.github.io/intro-to-web-dev/examples/webllm-summary/)
-[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/webllm-summary)
+[![Open in LiveCodes](https://img.shields.io/badge/Open%20in%20LiveCodes-575757)](https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/webllm-summary/livecodes.json)
 [![Open in StackBlitz](https://developer.stackblitz.com/img/open_in_stackblitz_small.svg)](https://stackblitz.com/github/kou029w/intro-to-web-dev/tree/main/examples/webllm-summary?file=script.js&view=preview)
 
-<iframe loading="lazy" src="https://livecodes.io/?x=https://github.com/kou029w/intro-to-web-dev/tree/main/examples/webllm-summary" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
+<iframe loading="lazy" src="https://livecodes.io/?config=https://kou029w.github.io/intro-to-web-dev/examples/webllm-summary/livecodes.json" style="width:100%; height:680px; border:0; border-radius:0.5rem;"></iframe>
 
 ### コードの要点
 
