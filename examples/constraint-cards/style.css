@@ -1,0 +1,60 @@
+html {
+  font-size: 100%;
+}
+
+main {
+  max-width: 64rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1rem;
+  margin-block: 1.5rem;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  padding: 1.25rem;
+  border: 2px solid currentColor;
+  border-radius: 0.75rem;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 1.5rem;
+}
+
+.card p {
+  margin: 0;
+}
+
+.card .deck {
+  font-weight: bold;
+  letter-spacing: 0.05em;
+}
+
+/* 山の違いは、色だけでなく線の種類でも区別する */
+.card[data-deck="0"] .deck::before { content: "● "; }
+.card[data-deck="1"] { border-style: dashed; }
+.card[data-deck="1"] .deck::before { content: "▲ "; }
+.card[data-deck="2"] { border-style: double; border-width: 4px; }
+.card[data-deck="2"] .deck::before { content: "■ "; }
+
+.card .hint {
+  font-size: 0.9em;
+  opacity: 0.8;
+}
+
+.card button {
+  margin-top: auto;
+  align-self: start;
+}

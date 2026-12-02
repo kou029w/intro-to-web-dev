@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>制約カード</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fogtype/css" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main>
+      <h1>制約カード</h1>
+      <p>
+        「使う人」「使う場面」「追加の条件」から1枚ずつ引きます。
+        基本の課題が動いたら、引いたカードの条件を満たすようにサンプルを改造します。
+      </p>
+
+      <p class="actions">
+        <button id="draw" type="button">3枚引く</button>
+        <button id="copy" type="button">このカードの URL をコピー</button>
+      </p>
+
+      <section id="cards" class="cards" aria-live="polite" aria-label="引いたカード"></section>
+    </main>
+    <script type="module" src="script.js"></script>
+  </body>
+</html>

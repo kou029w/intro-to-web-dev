@@ -618,7 +618,7 @@ PART 3
 ### **背景**
 
 - JavaScript だけでは、重い計算を速く動かしにくかった
-- C、C++、Rust で書かれた計算の資産は、ブラウザーの外にあった
+- C、C++、Rust\* で書かれた計算の資産は、ブラウザーの外にあった
 
 ### **答え**
 
@@ -627,6 +627,8 @@ PART 3
 - 画像編集や地図、CAD の Web 版も Wasm で動いている
 
 AI の推論ランタイムも、この流れでブラウザーに入ってきた
+
+> \* Rust の対応は Wasm 誕生後。Mozilla が推進し、相性がよい
 
 ---
 
@@ -702,7 +704,7 @@ PART 4
 
 # 記録を保存する
 
-## File System Access API と OPFS
+## File System Access API と <ruby>OPFS<rt>Origin Private File System</rt></ruby>
 
 ---
 

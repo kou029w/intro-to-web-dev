@@ -29,6 +29,12 @@ Web Serial API で M5Stack Core2 をつなぎ、測って、判断して、動�
 
 <!-- _class: cols timetable -->
 
+<style scoped>
+section.timetable h1 { margin-bottom: 8px; }
+section.timetable table { font-size: 20px; }
+section.timetable th, section.timetable td { padding-top: 1px; padding-bottom: 1px; }
+</style>
+
 # 今日の時間割
 
 ### **午前**
@@ -36,26 +42,46 @@ Web Serial API で M5Stack Core2 をつなぎ、測って、判断して、動�
 | 時刻 | 内容 |
 | --- | --- |
 | 10:00 | Day 1 の振り返り、機材の配布 |
-| 10:15 | Core2 の動作確認 |
-| 10:35 | Web Serial API の基礎 |
-| 11:15 | センサー値をモニターする |
-| 11:50 | 温湿度センサーをつなぐ |
-| 12:05 | 昼休み |
+| 10:10 | 参加者の自己紹介 |
+| 10:30 | Core2 の動作確認 |
+| 10:45 | Web Serial API の基礎 |
+| 11:10 | センサー値をモニターする |
+| 11:30 | 〜昼休み〜 |
 
 ### **午後**
 
 | 時刻 | 内容 |
 | --- | --- |
-| 13:05 | センサー値を Prompt API で解説させる |
-| 13:35 | サーボを配線し、可動範囲を記録する |
-| 14:05 | テキストでサーボを動かす |
-| 14:30 | Speech Recognition API の基礎 |
-| 15:00 | 声でサーボを動かす |
-| 15:10 | センサーと音声をつなぐ |
-| 16:05 | グループワーク |
-| 16:45 | 振り返りと質疑（17:00 終了） |
+| 12:30 | 温湿度センサーをつなぐ |
+| 12:45 | センサー値を Prompt API で解説させる |
+| 13:10 | サーボを配線し、可動範囲を記録する |
+| 13:35 | テキストでサーボを動かす |
+| 14:05 | Speech Recognition API の基礎 |
+| 14:20 | 声でサーボを動かす |
+| 14:30 | センサーと音声をつなぐ |
+| 15:20 | グループワーク |
+| 16:10 | 成果の共有 |
+| 16:25 | 質疑とディスカッション |
 
-> 休憩は 11:15、14:50、15:55 に10分ずつ
+> 休憩は 13:55、15:10 に10分ずつ　昼休み 11:30〜12:30　17:00 終了
+
+---
+
+<!-- _class: seq -->
+<!-- _backgroundImage: url('assets/avatar-wave.jxl') -->
+<!-- _backgroundSize: 220px -->
+<!-- _backgroundPosition: right 60px bottom 36px -->
+<!-- _backgroundRepeat: no-repeat -->
+
+# 参加者の自己紹介
+
+1人2分ほどで
+
+1. 名前と、ふだんの仕事
+1. Day 1 のミニチャレンジで作ったもの
+1. 自分の現場で、*測っている値*か*動かしている機器*を1つ
+
+> 例：恒温槽の温度、検査装置の判定結果、搬送装置の速度
 
 ---
 
@@ -618,20 +644,60 @@ PART 6
 
 # グループワーク
 
-### **課題の例**
+### **基本の課題（15分）**
 
 - 首を振る
 - 緊急停止（すぐ `release`）
 - 返事を読み上げる
 - `warning` でも小さく警告
 
-### **小さく作って動かして確かめる**
+### **制約カード（25分）**
 
-- 1つの動作が動いてから次を足す
-- 例を1つ足したら、出力を確かめる
-- 動いた状態に戻せるようにする
+- 動いたら、カードを引く
+- 条件を1つ満たしたら、次を引く
+- モデルに任せる部分と、コードで確かめる部分を先に分ける
 
-グループで1つ選び、サンプルを改造する
+2〜3人で1つ選び、サンプルを改造する
+
+> 最後の5分は、成果の共有の準備にあてる
+
+---
+
+<!-- _class: cols -->
+
+<style scoped>
+section.cols { grid-template-columns: repeat(3, 1fr); column-gap: 40px; }
+section.cols > h3:nth-of-type(3), section.cols > h3:nth-of-type(3) + * { grid-column: 3; }
+section.cols li { font-size: 24px; }
+</style>
+
+# 制約カードは、作り手の想定を1つずつ外す
+
+### **使う人**
+
+- 画面を見られない人
+- 耳が聞こえない人
+- 声を出しにくい人
+- 手が震える人
+- 日本語を母語としない人
+
+### **使う場面**
+
+- 騒がしい工場
+- 両手がふさがっている
+- 音を出せない場所
+- 3m離れた場所から見る
+- 誤作動が許されない設備
+
+### **追加の条件**
+
+- 理由を添える
+- 元に戻せる
+- 警告は1分に1回まで
+- 覚える操作は3つまで
+- 説明なしで使える
+
+> カードを引く：[kou029w.github.io/intro-to-web-dev/examples/constraint-cards/](https://kou029w.github.io/intro-to-web-dev/examples/constraint-cards/)
 
 ---
 
@@ -663,6 +729,29 @@ PART 6
 | 残す | File System Access API、OPFS | 試験記録、ログの保存 |
 
 > どの段階も、サーバーを置かずに、URL を開いた PC の中で動く
+
+---
+
+<!-- _class: seq -->
+<!-- _backgroundImage: url('assets/avatar-think.jxl') -->
+<!-- _backgroundSize: 200px -->
+<!-- _backgroundPosition: right 60px bottom 36px -->
+<!-- _backgroundRepeat: no-repeat -->
+
+<style scoped>
+section li { font-size: 26px; margin: 2px 0; }
+</style>
+
+# 質疑とディスカッション
+
+1. モデルを通さず、コードで処理すべき指示は何か
+1. 測る、判断する、動かす、残す。最初にブラウザーへ移すならどれか
+1. PC の中で完結することの利点と不安
+1. 制約カードで、自分の業務のシステムに思い当たることはあったか
+1. 試作を社内の現場に届けるまでの障壁
+1. 出力を見極める経験を、若手はどこで積むのか
+
+> 1つか2つを選んで全員で話し、持ち帰って試すことを1つ決めて終える
 
 ---
 
