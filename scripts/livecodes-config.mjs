@@ -22,14 +22,22 @@ for (const { name } of await readdir(src, { withFileTypes: true })) {
     .replace(/\s*<link[^>]*href="style\.css"[^>]*>/, "")
     .replace(/\s*<script[^>]*src="script\.js"[^>]*><\/script>/, "");
 
+  // LiveCodes はエディターのコードを別の場所から実行するので、<base> では相対 import を解決できない。
+  // "./core.js" のような相対 import を公開サイトの絶対 URL に書き換える
+  const base = `${site}${name}/`;
+  const script = (await read(name, "script.js")).replace(
+    /(\bfrom\s*|\bimport\s*\(?\s*)(["'])(\.{1,2}\/[^"']+)\2/g,
+    (_, head, quote, path) => `${head}${quote}${new URL(path, base)}${quote}`,
+  );
+
   const config = {
     title: html.match(/<title>(.*?)<\/title>/)?.[1] ?? name,
     htmlAttrs: html.match(/<html\s([^>]*)>/)?.[1] ?? "",
     // core.js など、エディターに入れないファイルの相対パスを解決する
-    head: `<base href="${site}${name}/">`,
+    head: `<base href="${base}">`,
     markup: { language: "html", content: markup },
     style: { language: "css", content: await read(name, "style.css") },
-    script: { language: "javascript", content: await read(name, "script.js") },
+    script: { language: "javascript", content: script },
   };
 
   await writeFile(join(out, name, "livecodes.json"), JSON.stringify(config));

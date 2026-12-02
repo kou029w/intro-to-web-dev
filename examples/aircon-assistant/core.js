@@ -37,6 +37,19 @@ export function shouldPress(result, power) {
     (result.action === "turn_off" && power === "on");
 }
 
+// スイッチを押す前に読み上げる確認の文。そのまま読み上げるので、記号を使わない
+export function confirmationText(result) {
+  const verb = result.action === "turn_on" ? "つけ" : "消し";
+  return `${result.speech} エアコンを${verb}ます。よろしければ、はいと答えてください。`;
+}
+
+// 音声認識の結果が「はい」だけのときに限り、承諾とみなす。
+// 「はいいいえ」や「はいはい」のような曖昧な返事は承諾にしない
+export function isAffirmative(transcript) {
+  if (typeof transcript !== "string") return false;
+  return transcript.replace(/[\s、。,.!！?？]/g, "") === "はい";
+}
+
 export function servoCommand(value) {
   if (!Number.isInteger(value) || value < 0 || value > 180) {
     throw new Error("角度は0〜180度の整数で指定してください。");

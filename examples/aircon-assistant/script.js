@@ -1,4 +1,4 @@
-import { summarize, shouldPress, pressCommands, ACTIONS, PRESS_COOLDOWN_MS, WINDOW_MS } from "./core.js";
+import { summarize, shouldPress, pressCommands, confirmationText, isAffirmative, ACTIONS, PRESS_COOLDOWN_MS, WINDOW_MS } from "./core.js";
 
 const $ = (id) => document.getElementById(id);
 const status = (text) => { $("status").textContent = text; };
@@ -12,6 +12,7 @@ let preparing = false;
 let busy = false;
 let lastJudgedAt = -Infinity;
 let lastPressedAt = -Infinity;
+let lastDeclinedAt = -Infinity;
 
 function record(type, data) {
   log.push({ at: new Date().toLocaleTimeString(), type, data });
@@ -92,6 +93,46 @@ function speak(text) {
   speechSynthesis.speak(utterance);
 }
 
+// 読み上げが終わるまで待つ。確認の問いかけは、読み上げの設定にかかわらず話す
+function say(text) {
+  return new Promise((resolve) => {
+    speechSynthesis.cancel();
+    const utterance = new SpeechSynthesisUtterance(text);
+    utterance.lang = "ja-JP";
+    utterance.onend = () => resolve();
+    utterance.onerror = () => resolve();
+    speechSynthesis.speak(utterance);
+  });
+}
+
+// 一度だけ聞き取り、認識した文字列を返す。何も聞き取れなければ空文字列を返す
+function listen(Recognition) {
+  return new Promise((resolve, reject) => {
+    const recognition = new Recognition();
+    recognition.lang = "ja-JP";
+    recognition.interimResults = false;
+    recognition.maxAlternatives = 1;
+    let transcript = "";
+    recognition.onresult = (event) => { transcript = event.results[0][0].transcript; };
+    recognition.onerror = (event) => {
+      if (event.error === "no-speech" || event.error === "aborted") return;
+      reject(new Error(`音声認識のエラー: ${event.error}`));
+    };
+    recognition.onend = () => resolve(transcript);
+    recognition.start();
+  });
+}
+
+async function confirmByVoice(text) {
+  const Recognition = self.SpeechRecognition || self.webkitSpeechRecognition;
+  if (!Recognition || !("speechSynthesis" in self)) {
+    throw new Error("音声で確認できません。Web Speech APIの音声合成と音声認識に対応したブラウザーを使ってください。");
+  }
+  await say(text);
+  status("聞き取っています。「はい」と答えると、スイッチを押します。");
+  return listen(Recognition);
+}
+
 async function send(line) {
   if (!writer) throw new Error("Core2に接続してください。");
   await writer.write(new TextEncoder().encode(`${line}\n`));
@@ -128,12 +169,33 @@ async function judge() {
       status("スイッチを押した直後なので、1分間は押し直しません。");
       return;
     }
+    const confirm = $("confirm").checked;
+    if (confirm) {
+      if (performance.now() - lastDeclinedAt < PRESS_COOLDOWN_MS) {
+        status("確認を見送った直後なので、1分間は確認し直しません。");
+        return;
+      }
+      status("判断を復唱しています。");
+      const answer = await confirmByVoice(confirmationText(result));
+      record("confirmation", answer);
+      if (!isAffirmative(answer)) {
+        lastDeclinedAt = performance.now();
+        status(`「はい」と確認できなかったので、スイッチを押しません。聞き取った言葉: ${answer || "なし"}`);
+        return;
+      }
+      // 聞き取りの間に、手動でエアコンの状態を合わせた場合に備える
+      if (!shouldPress(result, power)) {
+        status("確認の間にエアコンの状態が変わったので、スイッチは押しません。");
+        return;
+      }
+    }
     if (id !== connectionId) throw new Error("接続が変わりました。もう一度判断してください。");
     await pressSwitch();
     lastPressedAt = performance.now();
     setPower(result.action === "turn_on" ? "on" : "off");
     status("スイッチを押しました。エアコンの表示も目で確認してください。");
-    speak(result.speech);
+    // 確認したときは、判断をすでに読み上げている
+    if (!confirm) speak(result.speech);
   } finally {
     busy = false;
   }

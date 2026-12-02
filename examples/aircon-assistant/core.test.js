@@ -1,6 +1,6 @@
 import assert from "node:assert/strict";
 import { test } from "node:test";
-import { discomfortIndex, summarize, shouldPress, pressCommands, servoCommand } from "./core.js";
+import { discomfortIndex, summarize, shouldPress, pressCommands, servoCommand, isAffirmative, confirmationText } from "./core.js";
 
 test("不快指数を計算する", () => {
   assert.equal(discomfortIndex(25, 50), 71.8);
@@ -46,4 +46,18 @@ test("決めた形でない出力を拒否する", () => {
 test("押して戻す角度を検証する", () => {
   assert.deepEqual(pressCommands(120, 90), ["servo 0 120", "servo 0 90"]);
   for (const value of [-1, 181, 90.5, NaN]) assert.throws(() => servoCommand(value), /0〜180/);
+});
+
+test("「はい」だけを承諾とみなす", () => {
+  for (const text of ["はい", "はい。", " はい！"]) assert.equal(isAffirmative(text), true, text);
+  for (const text of ["", "いいえ", "はいいいえ", "はいはい", "いいえはい", undefined]) {
+    assert.equal(isAffirmative(text), false, String(text));
+  }
+});
+
+test("確認の文で操作を復唱する", () => {
+  assert.equal(
+    confirmationText({ action: "turn_off", speech: "涼しくなったので消します。" }),
+    "涼しくなったので消します。 エアコンを消します。よろしければ、はいと答えてください。",
+  );
 });
